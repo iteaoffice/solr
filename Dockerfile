@@ -1,4 +1,4 @@
-FROM solr:10.0.0
+FROM solr:latest
 LABEL maintainer="info@jield.nl"
 LABEL org.opencontainers.image.source="https://github.com/iteaoffice/solr"
 
